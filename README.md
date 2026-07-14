@@ -62,8 +62,8 @@ the full detail and caveats; this is the summary.
 ### Quick install
 
 ```bash
-git clone <this-repo>
-cd <this-repo>
+git clone https://github.com/Rootx202/coding-agent-team.git
+cd coding-agent-team
 ./install.sh          # installs into whichever tool dirs exist in your current project
 ./install.sh --global # also installs into your user-wide config dirs
 ```
